@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MealCraft - AI-Powered Meal Planning</title>
+    <meta name="description" content="A premium personalized recipe and meal planner utilizing AI.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SVG Gradient Defs (hidden) -->
+    <svg width="0" height="0" style="position:absolute">
+        <defs>
+            <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#7c3aed"/>
+                <stop offset="100%" stop-color="#2dd4bf"/>
+            </linearGradient>
+        </defs>
+    </svg>
+
+    <!-- ============ LANDING PAGE ============ -->
+    <div id="landingPage">
+        <!-- Sticky Navbar -->
+        <nav class="landing-nav" id="landingNav">
+            <div class="nav-logo">
+                <span class="brand-icon">🍽️</span> MealCraft
+            </div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How it Works</a>
+                <a href="#support">Support</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-text" onclick="toggleTheme()" title="Toggle Dark Mode">🌓</button>
+                <button class="btn-text" onclick="switchAuthTab('login'); document.getElementById('authModal').classList.add('active');">Login</button>
+                <button class="btn-cta" onclick="switchAuthTab('signup'); document.getElementById('authModal').classList.add('active');">Get Started</button>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <header class="hero-section">
+            <div class="hero-badge">✨ AI-POWERED MEAL PLANNING</div>
+            <h1 class="hero-title">Eat Smart. <br/>Plan Better.</h1>
+            <p class="hero-subtext">The beautifully designed meal planner that automatically aligns your diet, allergies, and calorie goals into perfect weekly strategies.</p>
+            <div class="hero-actions">
+                <button class="btn-primary" onclick="switchAuthTab('signup'); document.getElementById('authModal').classList.add('active');">Start Your Plan</button>
+                <button class="btn-outline">View Demo</button>
+            </div>
+
+            <!-- Mobile App Mockup Visual (Native CSS) -->
+            <div class="hero-mockup-wrapper">
+                <div class="mobile-mockup">
+                    <div class="mobile-notch"></div>
+                    <div class="mobile-screen">
+                        
+                        <!-- App Header -->
+                        <div class="mobile-header">
+                            <h3>Good Morning, Krishiv</h3>
+                            <p style="font-size:0.8rem; color:var(--text-muted);">Here's your plan for today.</p>
+                        </div>
+                        
+                        <div class="mobile-content">
+                            <!-- Macro Summary -->
+                            <div class="mobile-macro-card">
+                                <h4>Today's Target: 2,100 kcal</h4>
+                                <div class="mock-macro"><span>Protein</span><span style="color:#6C63FF">120g</span></div>
+                                <div class="mock-track"><div class="mock-fill" style="width:70%; background:#6C63FF"></div></div>
+                                <div style="margin-bottom:12px;"></div>
+                                <div class="mock-macro"><span>Carbs</span><span style="color:#00D4FF">200g</span></div>
+                                <div class="mock-track"><div class="mock-fill" style="width:40%; background:#00D4FF"></div></div>
+                            </div>
+                            
+                            <!-- Daily Meals List -->
+                            <div class="mobile-meal-list">
+                                <div class="mobile-meal-item">
+                                    <img src="thumb_avo.png" class="mobile-meal-img" alt="Avocado Toast">
+                                    <div class="mobile-meal-infoflex">
+                                        <h5>Avocado Toast</h5>
+                                        <p>Breakfast</p>
+                                    </div>
+                                    <div class="mobile-meal-cals">350 kcal</div>
+                                </div>
+                                
+                                <div class="mobile-meal-item">
+                                    <img src="thumb_quinoa.png" class="mobile-meal-img" alt="Quinoa Bowl">
+                                    <div class="mobile-meal-infoflex">
+                                        <h5>Quinoa Bowl</h5>
+                                        <p>Lunch</p>
+                                    </div>
+                                    <div class="mobile-meal-cals">550 kcal</div>
+                                </div>
+                                
+                                <div class="mobile-meal-item">
+                                    <img src="thumb_pasta.png" class="mobile-meal-img" alt="Protein Pasta">
+                                    <div class="mobile-meal-infoflex">
+                                        <h5>Protein Pasta</h5>
+                                        <p>Dinner</p>
+                                    </div>
+                                    <div class="mobile-meal-cals">600 kcal</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Social Proof Strip -->
+        <div class="social-proof">
+            <p>Trusted by 10,000+ performance seekers globally</p>
+            <div class="logos">
+                <span>WIRED</span>
+                <span>Men'sHealth</span>
+                <span>TechCrunch</span>
+                <span>GQ</span>
+            </div>
+        </div>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="how-it-works-section">
+            <div class="features-header">
+                <div class="hero-badge">THE PROCESS</div>
+                <h2>How It Works</h2>
+                <p class="hero-subtext" style="font-size: 1.1rem; margin: 0 auto; max-width: 500px;">From setting your diet goals to generating daily personalized menus, MealCraft handles the heavy lifting.</p>
+            </div>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                <div class="steps-grid">
+                    <!-- Step 1 -->
+                    <div class="step-card glass-element">
+                        <div class="step-icon">👤</div>
+                        <div class="step-number">STEP 01</div>
+                        <h3>Create Profile</h3>
+                        <p>Enter your unique diet preferences, caloric goals, and allergy restrictions into your secure MealCraft profile.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="step-card glass-element">
+                        <div class="step-icon">✨</div>
+                        <div class="step-number">STEP 02</div>
+                        <h3>AI Generates Plan</h3>
+                        <p>Our intelligent system dynamically generates personalized meal plans tailored exactly to your weekly macros.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="step-card glass-element">
+                        <div class="step-icon">📈</div>
+                        <div class="step-number">STEP 03</div>
+                        <h3>Track & Improve</h3>
+                        <p>Log your daily intake, track calories, and steadily progress towards your long-term health and performance goals.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features-section">
+            <div class="features-header">
+                <h2>Engineered for Results</h2>
+                <p style="color:var(--text-muted); font-size:1.1rem">Everything you need to hit your macronutrient targets instantly.</p>
+            </div>
+            
+            <div class="features-stack">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">🧠</div>
+                    <div class="feature-content">
+                        <h3>AI Meal Generation</h3>
+                        <p>Receive personalized recipes tailored to your precise biombo preferences.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">🛒</div>
+                    <div class="feature-content">
+                        <h3>Smart Grocery Lists</h3>
+                        <p>Automatically compiles entire recipe ingredients into an intuitive shopping checklist.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">📊</div>
+                    <div class="feature-content">
+                        <h3>Micro Tracking</h3>
+                        <p>Granular calorie and macro parsing across perfectly proportioned charts.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">🎛️</div>
+                    <div class="feature-content">
+                        <h3>Unified Dashboard</h3>
+                        <p>All your daily and weekly plans centralized in one gorgeous, dark-mode ready hub.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support Section -->
+        <section id="support" class="support-section">
+            <div class="support-container">
+                <div class="support-header">
+                    <h2>Always here to help</h2>
+                    <p>Have questions about your meal plan? Experiencing technical issues? Talk directly with our founder.</p>
+                </div>
+                <div class="support-card glass-card">
+                    <div class="support-profile">
+                        <div class="support-avatar">KS</div>
+                        <div>
+                            <h3 style="font-size: 1.3rem; margin-bottom: 4px;">Krishiv Sharma</h3>
+                            <p style="color: var(--primary); font-weight: 600; font-size: 0.95rem;">Founder & Support</p>
+                        </div>
+                    </div>
+                    <div class="support-methods">
+                        <a href="mailto:sha.krishiv@gmail.com" class="support-method">
+                            <span class="support-icon">✉️</span>
+                            <div>
+                                <div class="support-label">Email Us</div>
+                                <div class="support-value">sha.krishiv@gmail.com</div>
+                            </div>
+                        </a>
+                        <a href="tel:+917303201910" class="support-method">
+                            <span class="support-icon">📞</span>
+                            <div>
+                                <div class="support-label">Call Support</div>
+                                <div class="support-value">+91 73032 01910</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Minimal Footer -->
+        <footer class="landing-footer">
+            <div class="footer-logo"><span class="brand-icon">🍽️</span> MealCraft</div>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-copy">© 2026 MealCraft Inc.</div>
+        </footer>
+    </div>
+
+
+    <!-- ============ AUTH MODAL (Login / Signup) ============ -->
+    <div id="authModal" class="modal-overlay">
+        <div class="auth-card">
+            <button class="modal-close" onclick="document.getElementById('authModal').classList.remove('active')">✕</button>
+            
+            <div class="auth-header">
+                <div class="auth-deco">✦ ✦ ✦</div>
+                <h1>MealCraft</h1>
+                <div class="auth-divider"></div>
+            </div>
+
+            <div class="auth-toggle-pill">
+                <button class="toggle-btn active" id="loginTab" onclick="switchAuthTab('login')">Login</button>
+                <button class="toggle-btn" id="signupTab" onclick="switchAuthTab('signup')">Sign Up</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm" class="auth-form-content">
+                <div class="auth-titles">
+                    <h2>Welcome back</h2>
+                    <p>Enter your details to continue</p>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="loginEmail" placeholder="Email address" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="loginPassword" placeholder="Password" required>
+                </div>
+                <div id="loginError" class="form-error"></div>
+                <button type="submit" class="btn-auth-primary">Continue</button>
+                <p class="auth-footer-text">New here? <a href="#" onclick="switchAuthTab('signup'); return false;">Register</a></p>
+            </form>
+
+            <!-- Signup Form -->
+            <form id="signupForm" class="auth-form-content hidden">
+                <div class="auth-titles">
+                    <h2>Create your account</h2>
+                    <p>Join MealCraft for precision planning</p>
+                </div>
+                
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <input type="text" id="signupName" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group full">
+                        <input type="email" id="signupEmail" placeholder="Email address" required>
+                    </div>
+                    <div class="form-group full">
+                        <input type="password" id="signupPassword" placeholder="Password" minlength="6" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" id="signupHeight" placeholder="Height (cm)" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" id="signupWeight" placeholder="Weight (kg)" required>
+                    </div>
+                    <div class="form-group full">
+                        <input type="number" id="signupCalorieGoal" placeholder="Daily Calorie Goal" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="signupDiet" required>
+                            <option value="" disabled selected>Diet Preference</option>
+                            <option value="veg">Vegetarian</option>
+                            <option value="vegan">Vegan</option>
+                            <option value="non-vegetarian">Non-Veg</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <select id="signupGoal" required>
+                            <option value="" disabled selected>Target Goal</option>
+                            <option value="loss">Weight Loss</option>
+                            <option value="maintain">Maintenance</option>
+                            <option value="gain">Muscle Gain</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="signupError" class="form-error"></div>
+                <button type="submit" class="btn-auth-primary">Continue</button>
+                <p class="auth-footer-text">Already have an account? <a href="#" onclick="switchAuthTab('login'); return false;">Login</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============ PROFILE SETUP MODAL ============ -->
+    <div id="profileModal" class="modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div class="modal-icon">🍽️</div>
+                <h1>Setup Profile</h1>
+                <p>Let's personalize your planning engine.</p>
+            </div>
+            <form id="profileForm" class="modal-form">
+                <div class="form-group">
+                    <label for="userName">Name</label>
+                    <input type="text" id="userName" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="userAge">Age</label>
+                    <input type="number" id="userAge" placeholder="20" required>
+                </div>
+                <div class="form-group">
+                    <label>Dietary Preference</label>
+                    <div class="diet-options">
+                        <label class="diet-card" data-diet="vegetarian">
+                            <input type="radio" name="diet" value="vegetarian" checked>
+                            <span class="diet-icon">🥬</span>
+                            <span class="diet-label">Vegetari</span>
+                        </label>
+                        <label class="diet-card" data-diet="non-vegetarian">
+                            <input type="radio" name="diet" value="non-vegetarian">
+                            <span class="diet-icon">🍗</span>
+                            <span class="diet-label">Non-Veg</span>
+                        </label>
+                        <label class="diet-card" data-diet="vegan">
+                            <input type="radio" name="diet" value="vegan">
+                            <span class="diet-icon">🌱</span>
+                            <span class="diet-label">Vegan</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="calorieGoal">Calorie Target (kcal)</label>
+                    <input type="number" id="calorieGoal" value="2000" required>
+                </div>
+                <div class="form-group">
+                    <label for="allergies">Allergies (comma-separated)</label>
+                    <input type="text" id="allergies" placeholder="Peanuts, Eggs">
+                </div>
+                <button type="submit" class="btn-primary" id="startBtn">Finish Setup</button>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- ============ MAIN APP ============ -->
+    <div id="app" class="app hidden">
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <span class="brand-icon">🍽️</span>
+                <span class="brand-text">MealCraft</span>
+            </div>
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-section="dashboard" id="navDashboard"><span class="nav-icon">📊</span><span>Dashboard</span></button>
+                <button class="nav-item" data-section="recipes" id="navRecipes"><span class="nav-icon">📖</span><span>All Recipes</span></button>
+                <button class="nav-item" data-section="recommendations" id="navRecommendations"><span class="nav-icon">⭐</span><span>For You</span></button>
+                <button class="nav-item" data-section="daily" id="navDaily"><span class="nav-icon">⏰</span><span>Daily Plan</span></button>
+                <button class="nav-item" data-section="weekly" id="navWeekly"><span class="nav-icon">📅</span><span>Weekly Plan</span></button>
+                <button class="nav-item" data-section="calculator" id="navCalculator"><span class="nav-icon">🧮</span><span>Calculator</span></button>
+                <button class="nav-item" data-section="askai" id="navAskAI"><span class="nav-icon">🤖</span><span>Ask AI</span></button>
+                <button class="nav-item" data-section="favorites" id="navFavorites"><span class="nav-icon">❤️</span><span>Favorites</span></button>
+                <div class="nav-divider"></div>
+                <button class="nav-item" id="themeToggleBtn" onclick="toggleTheme()" style="justify-content:space-between"><span>🌓 Dark Mode</span></button>
+                <button class="nav-item nav-logout" id="navLogout" onclick="logoutUser()"><span class="nav-icon">🚪</span><span>Logout</span></button>
+                <button class="nav-item" data-section="profile" id="navProfile"><span class="nav-icon">👤</span><span>Profile</span></button>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-badge" id="sidebarUser">
+                    <div class="user-avatar" id="sidebarAvatar">K</div>
+                    <div class="user-info">
+                        <span class="user-name" id="sidebarName">Krishiv</span>
+                        <span class="user-diet" id="sidebarDiet">Vegetarian</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <!-- DASHBOARD -->
+            <section id="sectionDashboard" class="section active">
+                <div class="section-header" style="align-items: center;">
+                    <div>
+                        <h1 id="greetingText" style="font-size: 2.5rem; font-weight: 800; margin-bottom: 4px;">Welcome back, Krishiv 👋</h1>
+                        <p class="section-subtitle" id="profileEmailSubtitle" style="font-size: 1rem; color: var(--text-light);">Here's your meal overview for today</p>
+                    </div>
+                    <button class="btn-primary btn-regen" id="refreshDailyDash" onclick="generateAndShowDailyPlan()"><span>✨</span> Regenerate Plan</button>
+                </div>
+
+                <!-- Goal Mode Selector -->
+                <div class="goal-bar">
+                    <div class="goal-bar-left">
+                        <span class="goal-bar-label"><span class="emoji">🎯</span> Goal Mode</span>
+                        <div class="goal-toggle">
+                            <button class="goal-pill" data-goal="loss" onclick="setGoalMode('loss')"><span class="emoji">🔥</span> Weight Loss</button>
+                            <button class="goal-pill active" data-goal="maintain" onclick="setGoalMode('maintain')"><span class="emoji">⚖️</span> Maintenance</button>
+                            <button class="goal-pill" data-goal="gain" onclick="setGoalMode('gain')"><span class="emoji">💪</span> Muscle Gain</button>
+                        </div>
+                    </div>
+                    <div class="goal-status" id="goalStatus"><span class="emoji">⚖️</span> You are currently in <strong>Maintenance</strong> mode</div>
+                </div>
+
+                <div class="metrics-row">
+                    <!-- Calorie Ring Card -->
+                    <div class="metric-card metric-ring-card">
+                        <div class="calorie-ring-wrap">
+                            <svg class="calorie-ring" viewBox="0 0 200 200">
+                                <circle class="ring-bg" cx="100" cy="100" r="85"></circle>
+                                <circle class="ring-progress" id="calorieRing" cx="100" cy="100" r="85" stroke-dasharray="534" stroke-dashoffset="534"></circle>
+                            </svg>
+                            <div class="ring-label">
+                                <div class="ring-value-row"><span class="ring-value" id="dashCalories">0</span><span class="ring-goal-inline"> / <span id="dashGoal">2,000</span> kcal</span></div>
+                                <span class="ring-sub">Calories Consumed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Stacked Right Cards -->
+                    <div class="metrics-right-stack">
+                        <div class="metric-card metric-small">
+                            <div class="stat-icon-box stat-icon-blue">📅</div>
+                            <div class="stat-info">
+                                <span class="stat-value" id="dashMeals">4</span>
+                                <span class="stat-label">Meals Planned</span>
+                            </div>
+                        </div>
+                        <div class="metric-card metric-small">
+                            <div class="stat-icon-box stat-icon-amber">📖</div>
+                            <div class="stat-info">
+                                <span class="stat-value" id="dashRecipes">0</span>
+                                <span class="stat-label">Total Recipes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Suggestions Panel -->
+                <div class="ai-insights-card metric-card" id="aiInsightsCard">
+                    <div class="ai-insights-header">
+                        <span class="ai-insights-icon">🧠</span>
+                        <h3 class="ai-insights-title">AI Suggestions</h3>
+                    </div>
+                    <ul class="ai-insights-list" id="aiInsightsList">
+                        <li class="ai-insight-item"><span class="insight-dot dot-blue"></span>Generate a meal plan to see personalized insights.</li>
+                    </ul>
+                </div>
+
+                <h2 class="section-subheading">Today's Menu 🍴</h2>
+                <div class="daily-meals-grid" id="dashDailyMeals"></div>
+            </section>
+
+            <!-- ALL RECIPES -->
+            <section id="sectionRecipes" class="section">
+                <div class="section-header">
+                    <div><h1>📖 All Recipes</h1><p class="section-subtitle">Browse the complete recipe collection</p></div>
+                    <div class="search-bar">
+                        <input type="text" id="recipeSearch" placeholder="Search by name or cuisine...">
+                    </div>
+                </div>
+                <div class="filter-pills" id="filterPills">
+                    <button class="pill active" data-filter="all">All</button>
+                    <button class="pill" data-filter="breakfast">Breakfast</button>
+                    <button class="pill" data-filter="lunch">Lunch</button>
+                    <button class="pill" data-filter="dinner">Dinner</button>
+                    <button class="pill" data-filter="snack">Snack</button>
+                </div>
+                <div class="recipes-grid" id="recipesGrid"></div>
+            </section>
+
+            <!-- RECOMMENDATIONS -->
+            <section id="sectionRecommendations" class="section">
+                <div class="section-header">
+                    <div><h1>⭐ Personalized For You</h1><p class="section-subtitle">Recipes matching your diet & goals</p></div>
+                </div>
+                <div class="recipes-grid" id="recommendationsGrid"></div>
+            </section>
+
+            <!-- DAILY PLAN -->
+            <section id="sectionDaily" class="section">
+                <div class="section-header">
+                    <div><h1>⏰ Daily Meal Plan</h1><p class="section-subtitle">Your personalized meal plan</p></div>
+                    <button class="btn-primary" onclick="generateAndShowDailyPlan()">Regenerate Plan</button>
+                </div>
+                <div class="daily-timeline" id="dailyTimeline"></div>
+                <div class="daily-summary" id="dailySummary"></div>
+            </section>
+
+            <!-- WEEKLY PLAN -->
+            <section id="sectionWeekly" class="section">
+                <div class="section-header">
+                    <div><h1>📅 Weekly Meal Plan</h1><p class="section-subtitle">Your complete week at a glance</p></div>
+                    <button class="btn-primary" onclick="generateWeeklyPlan()">Regenerate</button>
+                </div>
+                <div class="weekly-grid" id="weeklyGrid"></div>
+            </section>
+
+            <!-- PROFILE -->
+            <section id="sectionProfile" class="section">
+                <div class="section-header">
+                    <div><h1>👤 Your Profile</h1><p class="section-subtitle">Manage preferences</p></div>
+                </div>
+                <div class="profile-card-large">
+                    <div class="profile-avatar-large" id="profileAvatarLg">K</div>
+                    <div class="profile-details">
+                        <div class="profile-row"><span class="profile-label">Email</span><span class="profile-value" id="profEmail">—</span></div>
+                        <div class="profile-row"><span class="profile-label">Name</span><span class="profile-value" id="profName">Krishiv</span></div>
+                        <div class="profile-row"><span class="profile-label">Age</span><span class="profile-value" id="profAge">20</span></div>
+                        <div class="profile-row"><span class="profile-label">Diet</span><span class="profile-value" id="profDiet">Vegetarian</span></div>
+                        <div class="profile-row"><span class="profile-label">Goal</span><span class="profile-value" id="profCal">2000 kcal</span></div>
+                        <div class="profile-row"><span class="profile-label">Allergies</span><span class="profile-value" id="profAllergies">None</span></div>
+                    </div>
+                    <button class="btn-outline" onclick="document.getElementById('profileModal').classList.add('active'); document.getElementById('app').classList.add('hidden');">Edit Profile</button>
+                </div>
+            </section>
+
+            <!-- CALORIE CALCULATOR -->
+            <section id="sectionCalculator" class="section">
+                <div class="section-header">
+                    <div><h1>🧮 Calorie Calculator</h1><p class="section-subtitle">Find your ideal daily calorie intake</p></div>
+                </div>
+                <div class="calc-layout">
+                    <div class="calc-card metric-card">
+                        <h3 class="calc-card-title">Your Details</h3>
+                        <form id="calcForm" class="calc-form" onsubmit="calculateCalories(event)">
+                            <div class="calc-row">
+                                <div class="form-group">
+                                    <label for="calcAge">Age</label>
+                                    <input type="number" id="calcAge" placeholder="e.g. 25" min="10" max="100" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="calcGender">Gender</label>
+                                    <select id="calcGender" required>
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="calc-row">
+                                <div class="form-group">
+                                    <label for="calcWeight">Weight (kg)</label>
+                                    <input type="number" id="calcWeight" placeholder="e.g. 70" min="20" max="300" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="calcHeight">Height (cm)</label>
+                                    <input type="number" id="calcHeight" placeholder="e.g. 175" min="100" max="250" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="calcActivity">Activity Level</label>
+                                <select id="calcActivity" required>
+                                    <option value="1.2">Sedentary (little or no exercise)</option>
+                                    <option value="1.375">Lightly Active (1-3 days/week)</option>
+                                    <option value="1.55" selected>Moderately Active (3-5 days/week)</option>
+                                    <option value="1.725">Very Active (6-7 days/week)</option>
+                                    <option value="1.9">Extra Active (intense daily)</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn-primary" style="width:100%; margin-top: 12px;">Calculate →</button>
+                        </form>
+                    </div>
+
+                    <div class="calc-card metric-card calc-result-card" id="calcResultCard" style="display:none;">
+                        <div class="calc-result-icon">🔥</div>
+                        <h3 class="calc-card-title">Your Daily Requirement</h3>
+                        <div class="calc-result-value" id="calcResultValue">0</div>
+                        <div class="calc-result-label">kcal / day</div>
+                        <div class="calc-breakdown" id="calcBreakdown"></div>
+                        <button class="btn-primary btn-apply" id="applyCaloriesBtn" onclick="applyCaloriesToDashboard()">✨ Apply to Dashboard</button>
+                        <p class="calc-note">This will update your daily calorie goal across MealCraft.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ASK AI -->
+            <section id="sectionAskai" class="section">
+                <div class="section-header">
+                    <div><h1>🤖 Ask AI</h1><p class="section-subtitle">Get smart meal suggestions based on your preferences</p></div>
+                </div>
+                <div class="ai-bar" id="aiBar">
+                    <div class="ai-bar-inner">
+                        <span class="ai-bar-icon">🤖</span>
+                        <input type="text" id="aiInput" class="ai-input" placeholder='Try "High protein vegetarian lunch" or "quick snack under 200 kcal"' onkeydown="if(event.key==='Enter') askAI()">
+                        <button class="btn-primary ai-btn" onclick="askAI()">Ask AI</button>
+                    </div>
+                </div>
+                <div class="ai-results-wrap" id="aiResultsWrap" style="display:none;">
+                    <div class="ai-results-header">
+                        <div class="ai-results-title"><span>✨</span> AI Suggestions</div>
+                        <button class="btn-outline ai-regen-btn" onclick="askAI()">↻ Regenerate</button>
+                    </div>
+                    <div class="ai-loading" id="aiLoading" style="display:none;">
+                        <div class="ai-spinner"></div>
+                        <span>Generating meals…</span>
+                    </div>
+                    <div class="ai-results-grid" id="aiResultsGrid"></div>
+                </div>
+            </section>
+
+            <!-- FAVORITES -->
+            <section id="sectionFavorites" class="section">
+                <div class="section-header">
+                    <div><h1>❤️ Favorites</h1><p class="section-subtitle">Your saved meals for quick access</p></div>
+                </div>
+                <div class="fav-empty" id="favEmpty"><span>💔</span><p>No favorites yet. Tap the heart icon on any meal card to save it here.</p></div>
+                <div class="daily-meals-grid" id="favGrid"></div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- RECIPE DETAIL MODAL -->
+    <div id="recipeModal" class="modal-overlay">
+        <div class="recipe-detail-card">
+            <button class="modal-close" id="closeRecipeModal" onclick="document.getElementById('recipeModal').classList.remove('active')">✕</button>
+            <div id="recipeDetailContent"></div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js?v=3"></script>
+</body>
+</html>

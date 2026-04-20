@@ -1,0 +1,122 @@
+[
+    {
+        "age": 20,
+        "allergies": [],
+        "dailyCalorieGoal": 2000,
+        "dietPreference": "Vegetarian",
+        "height": 0.0,
+        "name": "sha.krishiv@gmail.com",
+        "personalGoal": "",
+        "weight": 0.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 2000,
+        "dietPreference": "Vegetarian",
+        "height": 0.0,
+        "name": "Krishiv Sharma",
+        "personalGoal": "",
+        "weight": 0.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 2000,
+        "dietPreference": "Vegetarian",
+        "height": 0.0,
+        "name": "Harsh",
+        "personalGoal": "",
+        "weight": 0.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 2000,
+        "dietPreference": "Vegetarian",
+        "height": 0.0,
+        "name": "Test User",
+        "personalGoal": "",
+        "weight": 0.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 2000,
+        "dietPreference": "Vegetarian",
+        "height": 0.0,
+        "name": "Krishiv",
+        "personalGoal": "",
+        "weight": 0.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 2000,
+        "dietPreference": "Vegetarian",
+        "height": 0.0,
+        "name": "tanmay",
+        "personalGoal": "",
+        "weight": 0.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 2000,
+        "dietPreference": "Vegetarian",
+        "height": 0.0,
+        "name": "tanmay rai",
+        "personalGoal": "",
+        "weight": 0.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 2286,
+        "dietPreference": "Vegetarian",
+        "height": 0.0,
+        "name": "Shruti",
+        "personalGoal": "",
+        "weight": 0.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 1500,
+        "dietPreference": "Vegetarian",
+        "height": 0.0,
+        "name": "Nilabh",
+        "personalGoal": "",
+        "weight": 0.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 1500,
+        "dietPreference": "Vegetarian",
+        "height": 0.0,
+        "name": "OODP",
+        "personalGoal": "",
+        "weight": 0.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 1500,
+        "dietPreference": "Vegetarian",
+        "height": 170.0,
+        "name": "random",
+        "personalGoal": "maintain",
+        "weight": 60.0
+    },
+    {
+        "age": 25,
+        "allergies": [],
+        "dailyCalorieGoal": 1500,
+        "dietPreference": "Vegetarian",
+        "height": 170.0,
+        "name": "randomws",
+        "personalGoal": "maintain",
+        "weight": 60.0
+    }
+]

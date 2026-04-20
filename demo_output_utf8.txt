@@ -1,0 +1,668 @@
+﻿
+  +==============================================+
+  |                                              |
+  |    PERSONALIZED RECIPE & MEAL PLANNER        |
+  |    LLT-1: Application Development (OOP)      |
+  |                                              |
+  +==============================================+
+
+
+  ========= CREATE YOUR PROFILE =========
+
+  Enter your name:   Enter your age: 
+  Select dietary preference:
+    1. Vegetarian
+    2. Non-Vegetarian
+    3. Vegan
+  Choice: 
+  Enter daily calorie goal (e.g., 2000): 
+  How many food allergies do you have? (0 if none):     Allergy 1: 
+  Profile created successfully!
+
+
+  ============= USER PROFILE ===============
+    Name           : Krishiv
+    Age            : 20
+    Diet Preference: Vegetarian
+    Calorie Goal   : 2000 kcal/day
+    Allergies      : Peanuts
+  ===========================================
+  ============== MAIN MENU ====================
+    1. View All Recipes
+    2. Get Personalized Recommendations
+    3. Generate Daily Meal Plan
+    4. Generate Weekly Meal Plan
+    5. Search Recipes by Cuisine
+    6. View My Profile
+    7. Update Profile
+    8. Add a Custom Recipe
+    9. Exit
+  ==============================================
+  Enter your choice: 
+  ======= PERSONALIZED RECOMMENDATIONS =======
+    (Based on Krishiv's profile)
+
+  [1]
+  +------------------------------------------+
+  | Masala Dosa                              |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Breakfast
+    Cuisine   : South Indian
+    Calories  : 250 kcal
+    Prep Time : 30 minutes
+    Ingredients:
+      1. Rice batter
+      2. Urad dal
+      3. Potato
+      4. Onion
+      5. Mustard seeds
+
+  [2]
+  +------------------------------------------+
+  | Smoothie Bowl                            |
+  +------------------------------------------+
+    Category  : Vegan (Gluten-Free)
+    Meal      : Breakfast
+    Cuisine   : Continental
+    Calories  : 280 kcal
+    Prep Time : 10 minutes
+    Ingredients:
+      1. Banana
+      2. Berries
+      3. Almond milk
+      4. Chia seeds
+      5. Granola
+
+  [3]
+  +------------------------------------------+
+  | Idli Sambar                              |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Breakfast
+    Cuisine   : South Indian
+    Calories  : 200 kcal
+    Prep Time : 25 minutes
+    Ingredients:
+      1. Rice batter
+      2. Urad dal
+      3. Sambar powder
+      4. Vegetables
+
+  [4]
+  +------------------------------------------+
+  | Rajma Chawal                             |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Lunch
+    Cuisine   : North Indian
+    Calories  : 450 kcal
+    Prep Time : 40 minutes
+    Ingredients:
+      1. Rajma
+      2. Rice
+      3. Onion
+      4. Tomato
+      5. Spices
+
+  [5]
+  +------------------------------------------+
+  | Buddha Bowl                              |
+  +------------------------------------------+
+    Category  : Vegan (Gluten-Free)
+    Meal      : Lunch
+    Cuisine   : Continental
+    Calories  : 420 kcal
+    Prep Time : 25 minutes
+    Ingredients:
+      1. Quinoa
+      2. Chickpeas
+      3. Avocado
+      4. Sweet potato
+      5. Tahini
+
+  [6]
+  +------------------------------------------+
+  | Chole Bhature                            |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Lunch
+    Cuisine   : North Indian
+    Calories  : 520 kcal
+    Prep Time : 45 minutes
+    Ingredients:
+      1. Chickpeas
+      2. Flour
+      3. Yogurt
+      4. Onion
+      5. Spices
+
+  [7]
+  +------------------------------------------+
+  | Vegetable Fried Rice                     |
+  +------------------------------------------+
+    Category  : Vegan
+    Meal      : Lunch
+    Cuisine   : Chinese
+    Calories  : 380 kcal
+    Prep Time : 20 minutes
+    Ingredients:
+      1. Rice
+      2. Mixed vegetables
+      3. Soy sauce
+      4. Tofu
+      5. Sesame oil
+
+  [8]
+  +------------------------------------------+
+  | Paneer Butter Masala + Roti              |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Dinner
+    Cuisine   : North Indian
+    Calories  : 500 kcal
+    Prep Time : 35 minutes
+    Ingredients:
+      1. Paneer
+      2. Tomato
+      3. Butter
+      4. Cream
+      5. Wheat flour
+
+  [9]
+  +------------------------------------------+
+  | Dal Tadka with Roti                      |
+  +------------------------------------------+
+    Category  : Vegan
+    Meal      : Dinner
+    Cuisine   : Indian
+    Calories  : 350 kcal
+    Prep Time : 30 minutes
+    Ingredients:
+      1. Toor dal
+      2. Onion
+      3. Tomato
+      4. Ghee-free tadka
+      5. Wheat flour
+
+  [10]
+  +------------------------------------------+
+  | Aloo Gobi + Chapati                      |
+  +------------------------------------------+
+    Category  : Vegetarian (Jain-Friendly)
+    Meal      : Dinner
+    Cuisine   : North Indian
+    Calories  : 380 kcal
+    Prep Time : 30 minutes
+    Ingredients:
+      1. Potato
+      2. Cauliflower
+      3. Tomato
+      4. Spices
+      5. Wheat flour
+
+  [11]
+  +------------------------------------------+
+  | Mushroom Stir Fry + Rice                 |
+  +------------------------------------------+
+    Category  : Vegan (Gluten-Free)
+    Meal      : Dinner
+    Cuisine   : Asian
+    Calories  : 340 kcal
+    Prep Time : 20 minutes
+    Ingredients:
+      1. Mushroom
+      2. Bell pepper
+      3. Soy sauce
+      4. Rice
+      5. Garlic
+
+  [12]
+  +------------------------------------------+
+  | Samosa                                   |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Snack
+    Cuisine   : Indian
+    Calories  : 150 kcal
+    Prep Time : 40 minutes
+    Ingredients:
+      1. Potato
+      2. Peas
+      3. Flour
+      4. Cumin
+      5. Oil
+
+  [13]
+  +------------------------------------------+
+  | Fruit Salad                              |
+  +------------------------------------------+
+    Category  : Vegan (Gluten-Free)
+    Meal      : Snack
+    Cuisine   : Healthy
+    Calories  : 120 kcal
+    Prep Time : 10 minutes
+    Ingredients:
+      1. Apple
+      2. Banana
+      3. Pomegranate
+      4. Orange
+      5. Lemon juice
+
+  [14]
+  +------------------------------------------+
+  | Bread Pakora                             |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Snack
+    Cuisine   : Indian
+    Calories  : 200 kcal
+    Prep Time : 20 minutes
+    Ingredients:
+      1. Bread
+      2. Gram flour
+      3. Potato
+      4. Green chutney
+      5. Oil
+
+  Total: 14 recipe(s) match your profile.
+  ============== MAIN MENU ====================
+    1. View All Recipes
+    2. Get Personalized Recommendations
+    3. Generate Daily Meal Plan
+    4. Generate Weekly Meal Plan
+    5. Search Recipes by Cuisine
+    6. View My Profile
+    7. Update Profile
+    8. Add a Custom Recipe
+    9. Exit
+  ==============================================
+  Enter your choice: 
+  ============ DAILY MEAL PLAN ===============
+    For: Krishiv | Goal: 2000 kcal/day
+
+  --- Breakfast ---
+  +------------------------------------------+
+  | Smoothie Bowl                            |
+  +------------------------------------------+
+    Category  : Vegan (Gluten-Free)
+    Meal      : Breakfast
+    Cuisine   : Continental
+    Calories  : 280 kcal
+    Prep Time : 10 minutes
+    Ingredients:
+      1. Banana
+      2. Berries
+      3. Almond milk
+      4. Chia seeds
+      5. Granola
+
+  --- Lunch ---
+  +------------------------------------------+
+  | Rajma Chawal                             |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Lunch
+    Cuisine   : North Indian
+    Calories  : 450 kcal
+    Prep Time : 40 minutes
+    Ingredients:
+      1. Rajma
+      2. Rice
+      3. Onion
+      4. Tomato
+      5. Spices
+
+  --- Snack ---
+  +------------------------------------------+
+  | Fruit Salad                              |
+  +------------------------------------------+
+    Category  : Vegan (Gluten-Free)
+    Meal      : Snack
+    Cuisine   : Healthy
+    Calories  : 120 kcal
+    Prep Time : 10 minutes
+    Ingredients:
+      1. Apple
+      2. Banana
+      3. Pomegranate
+      4. Orange
+      5. Lemon juice
+
+  --- Dinner ---
+  +------------------------------------------+
+  | Paneer Butter Masala + Roti              |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Dinner
+    Cuisine   : North Indian
+    Calories  : 500 kcal
+    Prep Time : 35 minutes
+    Ingredients:
+      1. Paneer
+      2. Tomato
+      3. Butter
+      4. Cream
+      5. Wheat flour
+
+  =============================================
+    TOTAL ESTIMATED CALORIES: 1350 kcal
+    STATUS: Within your daily goal (2000 kcal)
+  =============================================
+
+  ============== MAIN MENU ====================
+    1. View All Recipes
+    2. Get Personalized Recommendations
+    3. Generate Daily Meal Plan
+    4. Generate Weekly Meal Plan
+    5. Search Recipes by Cuisine
+    6. View My Profile
+    7. Update Profile
+    8. Add a Custom Recipe
+    9. Exit
+  ==============================================
+  Enter your choice: 
+  ********** WEEKLY MEAL PLAN **********
+  For: Krishiv
+
+  =============== Monday ===============
+  -- Breakfast: Idli Sambar (200 kcal)
+  -- Lunch: Vegetable Fried Rice (380 kcal)
+  -- Dinner: Aloo Gobi + Chapati (380 kcal)
+  Day Total: 960 kcal
+
+  =============== Tuesday ===============
+  -- Breakfast: Smoothie Bowl (280 kcal)
+  -- Lunch: Rajma Chawal (450 kcal)
+  -- Dinner: Mushroom Stir Fry + Rice (340 kcal)
+  Day Total: 1070 kcal
+
+  =============== Wednesday ===============
+  -- Breakfast: Masala Dosa (250 kcal)
+  -- Lunch: Buddha Bowl (420 kcal)
+  -- Dinner: Mushroom Stir Fry + Rice (340 kcal)
+  Day Total: 1010 kcal
+
+  =============== Thursday ===============
+  -- Breakfast: Smoothie Bowl (280 kcal)
+  -- Lunch: Buddha Bowl (420 kcal)
+  -- Dinner: Paneer Butter Masala + Roti (500 kcal)
+  Day Total: 1200 kcal
+
+  =============== Friday ===============
+  -- Breakfast: Idli Sambar (200 kcal)
+  -- Lunch: Chole Bhature (520 kcal)
+  -- Dinner: Paneer Butter Masala + Roti (500 kcal)
+  Day Total: 1220 kcal
+
+  =============== Saturday ===============
+  -- Breakfast: Masala Dosa (250 kcal)
+  -- Lunch: Buddha Bowl (420 kcal)
+  -- Dinner: Aloo Gobi + Chapati (380 kcal)
+  Day Total: 1050 kcal
+
+  =============== Sunday ===============
+  -- Breakfast: Masala Dosa (250 kcal)
+  -- Lunch: Vegetable Fried Rice (380 kcal)
+  -- Dinner: Aloo Gobi + Chapati (380 kcal)
+  Day Total: 1010 kcal
+
+  *************************************
+
+  ============== MAIN MENU ====================
+    1. View All Recipes
+    2. Get Personalized Recommendations
+    3. Generate Daily Meal Plan
+    4. Generate Weekly Meal Plan
+    5. Search Recipes by Cuisine
+    6. View My Profile
+    7. Update Profile
+    8. Add a Custom Recipe
+    9. Exit
+  ==============================================
+  Enter your choice: 
+  Enter cuisine to search (e.g., Indian, Chinese): 
+  ===== SEARCH RESULTS: "Indian" =====
+  [1]
+  +------------------------------------------+
+  | Masala Dosa                              |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Breakfast
+    Cuisine   : South Indian
+    Calories  : 250 kcal
+    Prep Time : 30 minutes
+    Ingredients:
+      1. Rice batter
+      2. Urad dal
+      3. Potato
+      4. Onion
+      5. Mustard seeds
+
+  [2]
+  +------------------------------------------+
+  | Poha                                     |
+  +------------------------------------------+
+    Category  : Vegetarian (Jain-Friendly)
+    Meal      : Breakfast
+    Cuisine   : Indian
+    Calories  : 180 kcal
+    Prep Time : 15 minutes
+    Ingredients:
+      1. Flattened rice
+      2. Onion
+      3. Peanuts
+      4. Turmeric
+      5. Curry leaves
+
+  [3]
+  +------------------------------------------+
+  | Egg Bhurji                               |
+  +------------------------------------------+
+    Category  : Non-Vegetarian
+    Protein   : Egg
+    Meal      : Breakfast
+    Cuisine   : Indian
+    Calories  : 220 kcal
+    Prep Time : 10 minutes
+    Ingredients:
+      1. Eggs
+      2. Onion
+      3. Tomato
+      4. Green chili
+      5. Coriander
+
+  [4]
+  +------------------------------------------+
+  | Idli Sambar                              |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Breakfast
+    Cuisine   : South Indian
+    Calories  : 200 kcal
+    Prep Time : 25 minutes
+    Ingredients:
+      1. Rice batter
+      2. Urad dal
+      3. Sambar powder
+      4. Vegetables
+
+  [5]
+  +------------------------------------------+
+  | Rajma Chawal                             |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Lunch
+    Cuisine   : North Indian
+    Calories  : 450 kcal
+    Prep Time : 40 minutes
+    Ingredients:
+      1. Rajma
+      2. Rice
+      3. Onion
+      4. Tomato
+      5. Spices
+
+  [6]
+  +------------------------------------------+
+  | Chole Bhature                            |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Lunch
+    Cuisine   : North Indian
+    Calories  : 520 kcal
+    Prep Time : 45 minutes
+    Ingredients:
+      1. Chickpeas
+      2. Flour
+      3. Yogurt
+      4. Onion
+      5. Spices
+
+  [7]
+  +------------------------------------------+
+  | Paneer Butter Masala + Roti              |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Dinner
+    Cuisine   : North Indian
+    Calories  : 500 kcal
+    Prep Time : 35 minutes
+    Ingredients:
+      1. Paneer
+      2. Tomato
+      3. Butter
+      4. Cream
+      5. Wheat flour
+
+  [8]
+  +------------------------------------------+
+  | Butter Chicken + Naan                    |
+  +------------------------------------------+
+    Category  : Non-Vegetarian
+    Protein   : Chicken
+    Meal      : Dinner
+    Cuisine   : North Indian
+    Calories  : 620 kcal
+    Prep Time : 45 minutes
+    Ingredients:
+      1. Chicken
+      2. Tomato
+      3. Butter
+      4. Cream
+      5. Naan
+
+  [9]
+  +------------------------------------------+
+  | Dal Tadka with Roti                      |
+  +------------------------------------------+
+    Category  : Vegan
+    Meal      : Dinner
+    Cuisine   : Indian
+    Calories  : 350 kcal
+    Prep Time : 30 minutes
+    Ingredients:
+      1. Toor dal
+      2. Onion
+      3. Tomato
+      4. Ghee-free tadka
+      5. Wheat flour
+
+  [10]
+  +------------------------------------------+
+  | Aloo Gobi + Chapati                      |
+  +------------------------------------------+
+    Category  : Vegetarian (Jain-Friendly)
+    Meal      : Dinner
+    Cuisine   : North Indian
+    Calories  : 380 kcal
+    Prep Time : 30 minutes
+    Ingredients:
+      1. Potato
+      2. Cauliflower
+      3. Tomato
+      4. Spices
+      5. Wheat flour
+
+  [11]
+  +------------------------------------------+
+  | Samosa                                   |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Snack
+    Cuisine   : Indian
+    Calories  : 150 kcal
+    Prep Time : 40 minutes
+    Ingredients:
+      1. Potato
+      2. Peas
+      3. Flour
+      4. Cumin
+      5. Oil
+
+  [12]
+  +------------------------------------------+
+  | Bread Pakora                             |
+  +------------------------------------------+
+    Category  : Vegetarian
+    Meal      : Snack
+    Cuisine   : Indian
+    Calories  : 200 kcal
+    Prep Time : 20 minutes
+    Ingredients:
+      1. Bread
+      2. Gram flour
+      3. Potato
+      4. Green chutney
+      5. Oil
+
+  [13]
+  +------------------------------------------+
+  | Chicken Tikka                            |
+  +------------------------------------------+
+    Category  : Non-Vegetarian
+    Protein   : Chicken
+    Meal      : Snack
+    Cuisine   : Indian
+    Calories  : 180 kcal
+    Prep Time : 25 minutes
+    Ingredients:
+      1. Chicken
+      2. Yogurt
+      3. Tikka masala
+      4. Lemon
+      5. Onion
+
+  ============== MAIN MENU ====================
+    1. View All Recipes
+    2. Get Personalized Recommendations
+    3. Generate Daily Meal Plan
+    4. Generate Weekly Meal Plan
+    5. Search Recipes by Cuisine
+    6. View My Profile
+    7. Update Profile
+    8. Add a Custom Recipe
+    9. Exit
+  ==============================================
+  Enter your choice: 
+  ============= USER PROFILE ===============
+    Name           : Krishiv
+    Age            : 20
+    Diet Preference: Vegetarian
+    Calorie Goal   : 2000 kcal/day
+    Allergies      : Peanuts
+  ===========================================
+  ============== MAIN MENU ====================
+    1. View All Recipes
+    2. Get Personalized Recommendations
+    3. Generate Daily Meal Plan
+    4. Generate Weekly Meal Plan
+    5. Search Recipes by Cuisine
+    6. View My Profile
+    7. Update Profile
+    8. Add a Custom Recipe
+    9. Exit
+  ==============================================
+  Enter your choice: 
+  Thank you for using the Meal Planner! Eat healthy! :)
+
