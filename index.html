@@ -1,21 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MealCraft - AI-Powered Meal Planning</title>
     <meta name="description" content="A premium personalized recipe and meal planner utilizing AI.">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <!-- SVG Gradient Defs (hidden) -->
     <svg width="0" height="0" style="position:absolute">
         <defs>
             <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#7c3aed"/>
-                <stop offset="100%" stop-color="#2dd4bf"/>
+                <stop offset="0%" stop-color="#0d9488" />
+                <stop offset="100%" stop-color="#22d3ee" />
             </linearGradient>
         </defs>
     </svg>
@@ -34,18 +38,24 @@
             </div>
             <div class="nav-actions">
                 <button class="btn-text" onclick="toggleTheme()" title="Toggle Dark Mode">🌓</button>
-                <button class="btn-text" onclick="switchAuthTab('login'); document.getElementById('authModal').classList.add('active');">Login</button>
-                <button class="btn-cta" onclick="switchAuthTab('signup'); document.getElementById('authModal').classList.add('active');">Get Started</button>
+                <button class="btn-text"
+                    onclick="switchAuthTab('login'); document.getElementById('authModal').classList.add('active');">Login</button>
+                <button class="btn-cta"
+                    onclick="switchAuthTab('signup'); document.getElementById('authModal').classList.add('active');">Get
+                    Started</button>
             </div>
         </nav>
 
         <!-- Hero Section -->
         <header class="hero-section">
             <div class="hero-badge">✨ AI-POWERED MEAL PLANNING</div>
-            <h1 class="hero-title">Eat Smart. <br/>Plan Better.</h1>
-            <p class="hero-subtext">The beautifully designed meal planner that automatically aligns your diet, allergies, and calorie goals into perfect weekly strategies.</p>
+            <h1 class="hero-title">Eat Smart. <br />Plan Better.</h1>
+            <p class="hero-subtext">The beautifully designed meal planner that automatically aligns your diet,
+                allergies, and calorie goals into perfect weekly strategies.</p>
             <div class="hero-actions">
-                <button class="btn-primary" onclick="switchAuthTab('signup'); document.getElementById('authModal').classList.add('active');">Start Your Plan</button>
+                <button class="btn-primary"
+                    onclick="switchAuthTab('signup'); document.getElementById('authModal').classList.add('active');">Start
+                    Your Plan</button>
                 <button class="btn-outline">View Demo</button>
             </div>
 
@@ -54,24 +64,29 @@
                 <div class="mobile-mockup">
                     <div class="mobile-notch"></div>
                     <div class="mobile-screen">
-                        
+
                         <!-- App Header -->
                         <div class="mobile-header">
                             <h3>Good Morning, Krishiv</h3>
                             <p style="font-size:0.8rem; color:var(--text-muted);">Here's your plan for today.</p>
                         </div>
-                        
+
                         <div class="mobile-content">
                             <!-- Macro Summary -->
                             <div class="mobile-macro-card">
                                 <h4>Today's Target: 2,100 kcal</h4>
-                                <div class="mock-macro"><span>Protein</span><span style="color:#6C63FF">120g</span></div>
-                                <div class="mock-track"><div class="mock-fill" style="width:70%; background:#6C63FF"></div></div>
+                                <div class="mock-macro"><span>Protein</span><span style="color:#2dd4bf">120g</span>
+                                </div>
+                                <div class="mock-track">
+                                    <div class="mock-fill" style="width:70%; background:#2dd4bf"></div>
+                                </div>
                                 <div style="margin-bottom:12px;"></div>
-                                <div class="mock-macro"><span>Carbs</span><span style="color:#00D4FF">200g</span></div>
-                                <div class="mock-track"><div class="mock-fill" style="width:40%; background:#00D4FF"></div></div>
+                                <div class="mock-macro"><span>Carbs</span><span style="color:#22d3ee">200g</span></div>
+                                <div class="mock-track">
+                                    <div class="mock-fill" style="width:40%; background:#22d3ee"></div>
+                                </div>
                             </div>
-                            
+
                             <!-- Daily Meals List -->
                             <div class="mobile-meal-list">
                                 <div class="mobile-meal-item">
@@ -82,7 +97,7 @@
                                     </div>
                                     <div class="mobile-meal-cals">350 kcal</div>
                                 </div>
-                                
+
                                 <div class="mobile-meal-item">
                                     <img src="thumb_quinoa.png" class="mobile-meal-img" alt="Quinoa Bowl">
                                     <div class="mobile-meal-infoflex">
@@ -91,7 +106,7 @@
                                     </div>
                                     <div class="mobile-meal-cals">550 kcal</div>
                                 </div>
-                                
+
                                 <div class="mobile-meal-item">
                                     <img src="thumb_pasta.png" class="mobile-meal-img" alt="Protein Pasta">
                                     <div class="mobile-meal-infoflex">
@@ -124,9 +139,10 @@
             <div class="features-header">
                 <div class="hero-badge">THE PROCESS</div>
                 <h2>How It Works</h2>
-                <p class="hero-subtext" style="font-size: 1.1rem; margin: 0 auto; max-width: 500px;">From setting your diet goals to generating daily personalized menus, MealCraft handles the heavy lifting.</p>
+                <p class="hero-subtext" style="font-size: 1.1rem; margin: 0 auto; max-width: 500px;">From setting your
+                    diet goals to generating daily personalized menus, MealCraft handles the heavy lifting.</p>
             </div>
-            
+
             <div class="timeline-container">
                 <div class="timeline-line"></div>
                 <div class="steps-grid">
@@ -135,21 +151,24 @@
                         <div class="step-icon">👤</div>
                         <div class="step-number">STEP 01</div>
                         <h3>Create Profile</h3>
-                        <p>Enter your unique diet preferences, caloric goals, and allergy restrictions into your secure MealCraft profile.</p>
+                        <p>Enter your unique diet preferences, caloric goals, and allergy restrictions into your secure
+                            MealCraft profile.</p>
                     </div>
                     <!-- Step 2 -->
                     <div class="step-card glass-element">
                         <div class="step-icon">✨</div>
                         <div class="step-number">STEP 02</div>
                         <h3>AI Generates Plan</h3>
-                        <p>Our intelligent system dynamically generates personalized meal plans tailored exactly to your weekly macros.</p>
+                        <p>Our intelligent system dynamically generates personalized meal plans tailored exactly to your
+                            weekly macros.</p>
                     </div>
                     <!-- Step 3 -->
                     <div class="step-card glass-element">
                         <div class="step-icon">📈</div>
                         <div class="step-number">STEP 03</div>
                         <h3>Track & Improve</h3>
-                        <p>Log your daily intake, track calories, and steadily progress towards your long-term health and performance goals.</p>
+                        <p>Log your daily intake, track calories, and steadily progress towards your long-term health
+                            and performance goals.</p>
                     </div>
                 </div>
             </div>
@@ -159,9 +178,10 @@
         <section id="features" class="features-section">
             <div class="features-header">
                 <h2>Engineered for Results</h2>
-                <p style="color:var(--text-muted); font-size:1.1rem">Everything you need to hit your macronutrient targets instantly.</p>
+                <p style="color:var(--text-muted); font-size:1.1rem">Everything you need to hit your macronutrient
+                    targets instantly.</p>
             </div>
-            
+
             <div class="features-stack">
                 <div class="feature-card">
                     <div class="feature-icon-wrapper">🧠</div>
@@ -199,14 +219,16 @@
             <div class="support-container">
                 <div class="support-header">
                     <h2>Always here to help</h2>
-                    <p>Have questions about your meal plan? Experiencing technical issues? Talk directly with our founder.</p>
+                    <p>Have questions about your meal plan? Experiencing technical issues? Talk directly with our
+                        founder.</p>
                 </div>
                 <div class="support-card glass-card">
                     <div class="support-profile">
                         <div class="support-avatar">KS</div>
                         <div>
                             <h3 style="font-size: 1.3rem; margin-bottom: 4px;">Krishiv Sharma</h3>
-                            <p style="color: var(--primary); font-weight: 600; font-size: 0.95rem;">Founder & Support</p>
+                            <p style="color: var(--primary); font-weight: 600; font-size: 0.95rem;">Founder & Support
+                            </p>
                         </div>
                     </div>
                     <div class="support-methods">
@@ -245,8 +267,9 @@
     <!-- ============ AUTH MODAL (Login / Signup) ============ -->
     <div id="authModal" class="modal-overlay">
         <div class="auth-card">
-            <button class="modal-close" onclick="document.getElementById('authModal').classList.remove('active')">✕</button>
-            
+            <button class="modal-close"
+                onclick="document.getElementById('authModal').classList.remove('active')">✕</button>
+
             <div class="auth-header">
                 <div class="auth-deco">✦ ✦ ✦</div>
                 <h1>MealCraft</h1>
@@ -272,7 +295,8 @@
                 </div>
                 <div id="loginError" class="form-error"></div>
                 <button type="submit" class="btn-auth-primary">Continue</button>
-                <p class="auth-footer-text">New here? <a href="#" onclick="switchAuthTab('signup'); return false;">Register</a></p>
+                <p class="auth-footer-text">New here? <a href="#"
+                        onclick="switchAuthTab('signup'); return false;">Register</a></p>
             </form>
 
             <!-- Signup Form -->
@@ -281,7 +305,7 @@
                     <h2>Create your account</h2>
                     <p>Join MealCraft for precision planning</p>
                 </div>
-                
+
                 <div class="form-grid">
                     <div class="form-group full">
                         <input type="text" id="signupName" placeholder="Full Name" required>
@@ -321,7 +345,8 @@
 
                 <div id="signupError" class="form-error"></div>
                 <button type="submit" class="btn-auth-primary">Continue</button>
-                <p class="auth-footer-text">Already have an account? <a href="#" onclick="switchAuthTab('login'); return false;">Login</a></p>
+                <p class="auth-footer-text">Already have an account? <a href="#"
+                        onclick="switchAuthTab('login'); return false;">Login</a></p>
             </form>
         </div>
     </div>
@@ -386,18 +411,29 @@
                 <span class="brand-text">MealCraft</span>
             </div>
             <nav class="sidebar-nav">
-                <button class="nav-item active" data-section="dashboard" id="navDashboard"><span class="nav-icon">📊</span><span>Dashboard</span></button>
-                <button class="nav-item" data-section="recipes" id="navRecipes"><span class="nav-icon">📖</span><span>All Recipes</span></button>
-                <button class="nav-item" data-section="recommendations" id="navRecommendations"><span class="nav-icon">⭐</span><span>For You</span></button>
-                <button class="nav-item" data-section="daily" id="navDaily"><span class="nav-icon">⏰</span><span>Daily Plan</span></button>
-                <button class="nav-item" data-section="weekly" id="navWeekly"><span class="nav-icon">📅</span><span>Weekly Plan</span></button>
-                <button class="nav-item" data-section="calculator" id="navCalculator"><span class="nav-icon">🧮</span><span>Calculator</span></button>
-                <button class="nav-item" data-section="askai" id="navAskAI"><span class="nav-icon">🤖</span><span>Ask AI</span></button>
-                <button class="nav-item" data-section="favorites" id="navFavorites"><span class="nav-icon">❤️</span><span>Favorites</span></button>
+                <button class="nav-item active" data-section="dashboard" id="navDashboard"><span
+                        class="nav-icon">📊</span><span>Dashboard</span></button>
+                <button class="nav-item" data-section="recipes" id="navRecipes"><span
+                        class="nav-icon">📖</span><span>All Recipes</span></button>
+                <button class="nav-item" data-section="recommendations" id="navRecommendations"><span
+                        class="nav-icon">⭐</span><span>For You</span></button>
+                <button class="nav-item" data-section="daily" id="navDaily"><span class="nav-icon">⏰</span><span>Daily
+                        Plan</span></button>
+                <button class="nav-item" data-section="weekly" id="navWeekly"><span
+                        class="nav-icon">📅</span><span>Weekly Plan</span></button>
+                <button class="nav-item" data-section="calculator" id="navCalculator"><span
+                        class="nav-icon">🧮</span><span>Calculator</span></button>
+                <button class="nav-item" data-section="askai" id="navAskAI"><span class="nav-icon">🤖</span><span>Ask
+                        AI</span></button>
+                <button class="nav-item" data-section="favorites" id="navFavorites"><span
+                        class="nav-icon">❤️</span><span>Favorites</span></button>
                 <div class="nav-divider"></div>
-                <button class="nav-item" id="themeToggleBtn" onclick="toggleTheme()" style="justify-content:space-between"><span>🌓 Dark Mode</span></button>
-                <button class="nav-item nav-logout" id="navLogout" onclick="logoutUser()"><span class="nav-icon">🚪</span><span>Logout</span></button>
-                <button class="nav-item" data-section="profile" id="navProfile"><span class="nav-icon">👤</span><span>Profile</span></button>
+                <button class="nav-item" id="themeToggleBtn" onclick="toggleTheme()"
+                    style="justify-content:space-between"><span>🌓 Dark Mode</span></button>
+                <button class="nav-item nav-logout" id="navLogout" onclick="logoutUser()"><span
+                        class="nav-icon">🚪</span><span>Logout</span></button>
+                <button class="nav-item" data-section="profile" id="navProfile"><span
+                        class="nav-icon">👤</span><span>Profile</span></button>
             </nav>
             <div class="sidebar-footer">
                 <div class="user-badge" id="sidebarUser">
@@ -416,10 +452,13 @@
             <section id="sectionDashboard" class="section active">
                 <div class="section-header" style="align-items: center;">
                     <div>
-                        <h1 id="greetingText" style="font-size: 2.5rem; font-weight: 800; margin-bottom: 4px;">Welcome back, Krishiv 👋</h1>
-                        <p class="section-subtitle" id="profileEmailSubtitle" style="font-size: 1rem; color: var(--text-light);">Here's your meal overview for today</p>
+                        <h1 id="greetingText" style="font-size: 2.5rem; font-weight: 800; margin-bottom: 4px;">Welcome
+                            back, Krishiv 👋</h1>
+                        <p class="section-subtitle" id="profileEmailSubtitle"
+                            style="font-size: 1rem; color: var(--text-light);">Here's your meal overview for today</p>
                     </div>
-                    <button class="btn-primary btn-regen" id="refreshDailyDash" onclick="generateAndShowDailyPlan()"><span>✨</span> Regenerate Plan</button>
+                    <button class="btn-primary btn-regen" id="refreshDailyDash"
+                        onclick="generateAndShowDailyPlan()"><span>✨</span> Regenerate Plan</button>
                 </div>
 
                 <!-- Goal Mode Selector -->
@@ -427,12 +466,16 @@
                     <div class="goal-bar-left">
                         <span class="goal-bar-label"><span class="emoji">🎯</span> Goal Mode</span>
                         <div class="goal-toggle">
-                            <button class="goal-pill" data-goal="loss" onclick="setGoalMode('loss')"><span class="emoji">🔥</span> Weight Loss</button>
-                            <button class="goal-pill active" data-goal="maintain" onclick="setGoalMode('maintain')"><span class="emoji">⚖️</span> Maintenance</button>
-                            <button class="goal-pill" data-goal="gain" onclick="setGoalMode('gain')"><span class="emoji">💪</span> Muscle Gain</button>
+                            <button class="goal-pill" data-goal="loss" onclick="setGoalMode('loss')"><span
+                                    class="emoji">🔥</span> Weight Loss</button>
+                            <button class="goal-pill active" data-goal="maintain"
+                                onclick="setGoalMode('maintain')"><span class="emoji">⚖️</span> Maintenance</button>
+                            <button class="goal-pill" data-goal="gain" onclick="setGoalMode('gain')"><span
+                                    class="emoji">💪</span> Muscle Gain</button>
                         </div>
                     </div>
-                    <div class="goal-status" id="goalStatus"><span class="emoji">⚖️</span> You are currently in <strong>Maintenance</strong> mode</div>
+                    <div class="goal-status" id="goalStatus"><span class="emoji">⚖️</span> You are currently in
+                        <strong>Maintenance</strong> mode</div>
                 </div>
 
                 <div class="metrics-row">
@@ -441,10 +484,12 @@
                         <div class="calorie-ring-wrap">
                             <svg class="calorie-ring" viewBox="0 0 200 200">
                                 <circle class="ring-bg" cx="100" cy="100" r="85"></circle>
-                                <circle class="ring-progress" id="calorieRing" cx="100" cy="100" r="85" stroke-dasharray="534" stroke-dashoffset="534"></circle>
+                                <circle class="ring-progress" id="calorieRing" cx="100" cy="100" r="85"
+                                    stroke-dasharray="534" stroke-dashoffset="534"></circle>
                             </svg>
                             <div class="ring-label">
-                                <div class="ring-value-row"><span class="ring-value" id="dashCalories">0</span><span class="ring-goal-inline"> / <span id="dashGoal">2,000</span> kcal</span></div>
+                                <div class="ring-value-row"><span class="ring-value" id="dashCalories">0</span><span
+                                        class="ring-goal-inline"> / <span id="dashGoal">2,000</span> kcal</span></div>
                                 <span class="ring-sub">Calories Consumed</span>
                             </div>
                         </div>
@@ -475,7 +520,8 @@
                         <h3 class="ai-insights-title">AI Suggestions</h3>
                     </div>
                     <ul class="ai-insights-list" id="aiInsightsList">
-                        <li class="ai-insight-item"><span class="insight-dot dot-blue"></span>Generate a meal plan to see personalized insights.</li>
+                        <li class="ai-insight-item"><span class="insight-dot dot-blue"></span>Generate a meal plan to
+                            see personalized insights.</li>
                     </ul>
                 </div>
 
@@ -486,7 +532,10 @@
             <!-- ALL RECIPES -->
             <section id="sectionRecipes" class="section">
                 <div class="section-header">
-                    <div><h1>📖 All Recipes</h1><p class="section-subtitle">Browse the complete recipe collection</p></div>
+                    <div>
+                        <h1>📖 All Recipes</h1>
+                        <p class="section-subtitle">Browse the complete recipe collection</p>
+                    </div>
                     <div class="search-bar">
                         <input type="text" id="recipeSearch" placeholder="Search by name or cuisine...">
                     </div>
@@ -504,7 +553,10 @@
             <!-- RECOMMENDATIONS -->
             <section id="sectionRecommendations" class="section">
                 <div class="section-header">
-                    <div><h1>⭐ Personalized For You</h1><p class="section-subtitle">Recipes matching your diet & goals</p></div>
+                    <div>
+                        <h1>⭐ Personalized For You</h1>
+                        <p class="section-subtitle">Recipes matching your diet & goals</p>
+                    </div>
                 </div>
                 <div class="recipes-grid" id="recommendationsGrid"></div>
             </section>
@@ -512,7 +564,10 @@
             <!-- DAILY PLAN -->
             <section id="sectionDaily" class="section">
                 <div class="section-header">
-                    <div><h1>⏰ Daily Meal Plan</h1><p class="section-subtitle">Your personalized meal plan</p></div>
+                    <div>
+                        <h1>⏰ Daily Meal Plan</h1>
+                        <p class="section-subtitle">Your personalized meal plan</p>
+                    </div>
                     <button class="btn-primary" onclick="generateAndShowDailyPlan()">Regenerate Plan</button>
                 </div>
                 <div class="daily-timeline" id="dailyTimeline"></div>
@@ -522,7 +577,10 @@
             <!-- WEEKLY PLAN -->
             <section id="sectionWeekly" class="section">
                 <div class="section-header">
-                    <div><h1>📅 Weekly Meal Plan</h1><p class="section-subtitle">Your complete week at a glance</p></div>
+                    <div>
+                        <h1>📅 Weekly Meal Plan</h1>
+                        <p class="section-subtitle">Your complete week at a glance</p>
+                    </div>
                     <button class="btn-primary" onclick="generateWeeklyPlan()">Regenerate</button>
                 </div>
                 <div class="weekly-grid" id="weeklyGrid"></div>
@@ -531,26 +589,40 @@
             <!-- PROFILE -->
             <section id="sectionProfile" class="section">
                 <div class="section-header">
-                    <div><h1>👤 Your Profile</h1><p class="section-subtitle">Manage preferences</p></div>
+                    <div>
+                        <h1>👤 Your Profile</h1>
+                        <p class="section-subtitle">Manage preferences</p>
+                    </div>
                 </div>
                 <div class="profile-card-large">
                     <div class="profile-avatar-large" id="profileAvatarLg">K</div>
                     <div class="profile-details">
-                        <div class="profile-row"><span class="profile-label">Email</span><span class="profile-value" id="profEmail">—</span></div>
-                        <div class="profile-row"><span class="profile-label">Name</span><span class="profile-value" id="profName">Krishiv</span></div>
-                        <div class="profile-row"><span class="profile-label">Age</span><span class="profile-value" id="profAge">20</span></div>
-                        <div class="profile-row"><span class="profile-label">Diet</span><span class="profile-value" id="profDiet">Vegetarian</span></div>
-                        <div class="profile-row"><span class="profile-label">Goal</span><span class="profile-value" id="profCal">2000 kcal</span></div>
-                        <div class="profile-row"><span class="profile-label">Allergies</span><span class="profile-value" id="profAllergies">None</span></div>
+                        <div class="profile-row"><span class="profile-label">Email</span><span class="profile-value"
+                                id="profEmail">—</span></div>
+                        <div class="profile-row"><span class="profile-label">Name</span><span class="profile-value"
+                                id="profName">Krishiv</span></div>
+                        <div class="profile-row"><span class="profile-label">Age</span><span class="profile-value"
+                                id="profAge">20</span></div>
+                        <div class="profile-row"><span class="profile-label">Diet</span><span class="profile-value"
+                                id="profDiet">Vegetarian</span></div>
+                        <div class="profile-row"><span class="profile-label">Goal</span><span class="profile-value"
+                                id="profCal">2000 kcal</span></div>
+                        <div class="profile-row"><span class="profile-label">Allergies</span><span class="profile-value"
+                                id="profAllergies">None</span></div>
                     </div>
-                    <button class="btn-outline" onclick="document.getElementById('profileModal').classList.add('active'); document.getElementById('app').classList.add('hidden');">Edit Profile</button>
+                    <button class="btn-outline"
+                        onclick="document.getElementById('profileModal').classList.add('active'); document.getElementById('app').classList.add('hidden');">Edit
+                        Profile</button>
                 </div>
             </section>
 
             <!-- CALORIE CALCULATOR -->
             <section id="sectionCalculator" class="section">
                 <div class="section-header">
-                    <div><h1>🧮 Calorie Calculator</h1><p class="section-subtitle">Find your ideal daily calorie intake</p></div>
+                    <div>
+                        <h1>🧮 Calorie Calculator</h1>
+                        <p class="section-subtitle">Find your ideal daily calorie intake</p>
+                    </div>
                 </div>
                 <div class="calc-layout">
                     <div class="calc-card metric-card">
@@ -572,11 +644,13 @@
                             <div class="calc-row">
                                 <div class="form-group">
                                     <label for="calcWeight">Weight (kg)</label>
-                                    <input type="number" id="calcWeight" placeholder="e.g. 70" min="20" max="300" required>
+                                    <input type="number" id="calcWeight" placeholder="e.g. 70" min="20" max="300"
+                                        required>
                                 </div>
                                 <div class="form-group">
                                     <label for="calcHeight">Height (cm)</label>
-                                    <input type="number" id="calcHeight" placeholder="e.g. 175" min="100" max="250" required>
+                                    <input type="number" id="calcHeight" placeholder="e.g. 175" min="100" max="250"
+                                        required>
                                 </div>
                             </div>
                             <div class="form-group">
@@ -589,7 +663,8 @@
                                     <option value="1.9">Extra Active (intense daily)</option>
                                 </select>
                             </div>
-                            <button type="submit" class="btn-primary" style="width:100%; margin-top: 12px;">Calculate →</button>
+                            <button type="submit" class="btn-primary" style="width:100%; margin-top: 12px;">Calculate
+                                →</button>
                         </form>
                     </div>
 
@@ -599,7 +674,8 @@
                         <div class="calc-result-value" id="calcResultValue">0</div>
                         <div class="calc-result-label">kcal / day</div>
                         <div class="calc-breakdown" id="calcBreakdown"></div>
-                        <button class="btn-primary btn-apply" id="applyCaloriesBtn" onclick="applyCaloriesToDashboard()">✨ Apply to Dashboard</button>
+                        <button class="btn-primary btn-apply" id="applyCaloriesBtn"
+                            onclick="applyCaloriesToDashboard()">✨ Apply to Dashboard</button>
                         <p class="calc-note">This will update your daily calorie goal across MealCraft.</p>
                     </div>
                 </div>
@@ -608,12 +684,17 @@
             <!-- ASK AI -->
             <section id="sectionAskai" class="section">
                 <div class="section-header">
-                    <div><h1>🤖 Ask AI</h1><p class="section-subtitle">Get smart meal suggestions based on your preferences</p></div>
+                    <div>
+                        <h1>🤖 Ask AI</h1>
+                        <p class="section-subtitle">Get smart meal suggestions based on your preferences</p>
+                    </div>
                 </div>
                 <div class="ai-bar" id="aiBar">
                     <div class="ai-bar-inner">
                         <span class="ai-bar-icon">🤖</span>
-                        <input type="text" id="aiInput" class="ai-input" placeholder='Try "High protein vegetarian lunch" or "quick snack under 200 kcal"' onkeydown="if(event.key==='Enter') askAI()">
+                        <input type="text" id="aiInput" class="ai-input"
+                            placeholder='Try "High protein vegetarian lunch" or "quick snack under 200 kcal"'
+                            onkeydown="if(event.key==='Enter') askAI()">
                         <button class="btn-primary ai-btn" onclick="askAI()">Ask AI</button>
                     </div>
                 </div>
@@ -633,9 +714,14 @@
             <!-- FAVORITES -->
             <section id="sectionFavorites" class="section">
                 <div class="section-header">
-                    <div><h1>❤️ Favorites</h1><p class="section-subtitle">Your saved meals for quick access</p></div>
+                    <div>
+                        <h1>❤️ Favorites</h1>
+                        <p class="section-subtitle">Your saved meals for quick access</p>
+                    </div>
                 </div>
-                <div class="fav-empty" id="favEmpty"><span>💔</span><p>No favorites yet. Tap the heart icon on any meal card to save it here.</p></div>
+                <div class="fav-empty" id="favEmpty"><span>💔</span>
+                    <p>No favorites yet. Tap the heart icon on any meal card to save it here.</p>
+                </div>
                 <div class="daily-meals-grid" id="favGrid"></div>
             </section>
 
@@ -645,7 +731,8 @@
     <!-- RECIPE DETAIL MODAL -->
     <div id="recipeModal" class="modal-overlay">
         <div class="recipe-detail-card">
-            <button class="modal-close" id="closeRecipeModal" onclick="document.getElementById('recipeModal').classList.remove('active')">✕</button>
+            <button class="modal-close" id="closeRecipeModal"
+                onclick="document.getElementById('recipeModal').classList.remove('active')">✕</button>
             <div id="recipeDetailContent"></div>
         </div>
     </div>
@@ -655,4 +742,5 @@
 
     <script src="app.js?v=3"></script>
 </body>
+
 </html>

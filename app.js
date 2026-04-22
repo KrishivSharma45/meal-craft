@@ -338,7 +338,7 @@ function getBadgeStyle(mealType) {
     const type = mealType.toLowerCase();
     if (type.includes('breakfast')) return 'background: rgba(251, 191, 36, 0.9); color: #1a1500;';
     if (type.includes('lunch'))     return 'background: rgba(52, 211, 153, 0.9); color: #002a1a;';
-    if (type.includes('dinner'))    return 'background: rgba(167, 139, 250, 0.9); color: #1a0040;';
+    if (type.includes('dinner'))    return 'background: rgba(13, 148, 136, 0.9); color: #002a1a;';
     if (type.includes('snack'))     return 'background: rgba(251, 146, 60, 0.9); color: #1a0e00;';
     return 'background: rgba(255,255,255,0.9); color: #111;';
 }
@@ -706,12 +706,12 @@ function calculateCalories(e) {
     document.getElementById('calcBreakdown').innerHTML = `
         <div class="calc-breakdown-item">
             <span class="calc-breakdown-label">Protein</span>
-            <div class="calc-breakdown-bar"><div class="calc-breakdown-fill" style="width:${30}%; background: linear-gradient(90deg, #7c3aed, #a78bfa);"></div></div>
+            <div class="calc-breakdown-bar"><div class="calc-breakdown-fill" style="width:${30}%; background: linear-gradient(90deg, #0d9488, #5eead4);"></div></div>
             <span class="calc-breakdown-val">${protein}g</span>
         </div>
         <div class="calc-breakdown-item">
             <span class="calc-breakdown-label">Carbs</span>
-            <div class="calc-breakdown-bar"><div class="calc-breakdown-fill" style="width:${45}%; background: linear-gradient(90deg, #2dd4bf, #5eead4);"></div></div>
+            <div class="calc-breakdown-bar"><div class="calc-breakdown-fill" style="width:${45}%; background: linear-gradient(90deg, #06b6d4, #22d3ee);"></div></div>
             <span class="calc-breakdown-val">${carbs}g</span>
         </div>
         <div class="calc-breakdown-item">
