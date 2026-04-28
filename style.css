@@ -179,11 +179,11 @@ a:hover { color: var(--primary-hover); }
     font-family: 'Outfit', sans-serif;
     font-weight: 800;
     font-size: 1.5rem;
-    color: var(--text-main);
+    color: #ffffff;
     display: flex; align-items: center; gap: 8px;
 }
 .nav-links { display: flex; gap: 32px; align-items: center; }
-.nav-links a { color: var(--text-muted); font-weight: 500; }
+.nav-links a { color: #cbd5e1; font-weight: 500; }
 .nav-links a:hover { color: var(--text-main); }
 .nav-actions { display: flex; gap: 16px; align-items: center; }
 
@@ -271,11 +271,12 @@ a:hover { color: var(--primary-hover); }
     line-height: 1.1;
     margin-bottom: 24px;
     max-width: 800px;
+    color: #ffffff;
 }
 
 .hero-subtext {
     font-size: 1.25rem;
-    color: var(--text-muted);
+    color: #cbd5e1;
     max-width: 600px;
     margin-bottom: 40px;
 }

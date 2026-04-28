@@ -478,6 +478,19 @@
                         <strong>Maintenance</strong> mode</div>
                 </div>
 
+                <!-- Diet Prep Selector -->
+                <div class="goal-bar" style="margin-top: 12px;">
+                    <div class="goal-bar-left">
+                        <span class="goal-bar-label"><span class="emoji">🥗</span> Diet Mode</span>
+                        <div class="goal-toggle" id="dietToggle">
+                            <button class="goal-pill" data-diet-mode="vegetarian" onclick="setDietMode('vegetarian')"><span class="emoji">🥬</span> Veg</button>
+                            <button class="goal-pill" data-diet-mode="non-vegetarian" onclick="setDietMode('non-vegetarian')"><span class="emoji">🍗</span> Non-Veg</button>
+                            <button class="goal-pill" data-diet-mode="vegan" onclick="setDietMode('vegan')"><span class="emoji">🌱</span> Vegan</button>
+                        </div>
+                    </div>
+                    <div class="goal-status" id="dietModeStatus"><span class="emoji">🥬</span> Currently planning <strong>Vegetarian</strong> meals</div>
+                </div>
+
                 <div class="metrics-row">
                     <!-- Calorie Ring Card -->
                     <div class="metric-card metric-ring-card">

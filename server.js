@@ -168,17 +168,34 @@ app.post('/api/login', async (req, res) => {
     }
 });
 
-// PUT /api/profile — Update user profile
-app.put('/api/profile', (req, res) => {
+// GET /api/profile - Get user profile
+app.get('/api/profile', verifyToken, (req, res) => {
     try {
-        const { email, name, age, diet, calorieGoal, allergies } = req.body;
+        const user = db.prepare('SELECT * FROM users WHERE email = ?').get(req.user.email);
+        if (!user) return res.status(404).json({ error: 'User not found.' });
+        res.json({
+            id: user.id,
+            email: user.email,
+            name: user.name,
+            age: user.age || 20,
+            dietPreference: user.diet || 'Vegetarian',
+            dailyCalorieGoal: user.calorieGoal || 2000,
+            allergies: user.allergies ? user.allergies.split(',') : []
+        });
+    } catch (err) {
+        console.error('  [ERROR] Get Profile:', err.message);
+        res.status(500).json({ error: 'Server error.' });
+    }
+});
 
-        if (!email) {
-            return res.status(400).json({ error: 'Email is required.' });
-        }
+// PUT /api/profile — Update user profile
+app.put('/api/profile', verifyToken, (req, res) => {
+    try {
+        const email = req.user.email;
+        const { name, age, diet, calorieGoal, allergies } = req.body;
 
         // Check user exists
-        const user = db.prepare('SELECT id FROM users WHERE email = ?').get(email.toLowerCase());
+        const user = db.prepare('SELECT id FROM users WHERE email = ?').get(email);
         if (!user) {
             return res.status(404).json({ error: 'User not found.' });
         }
@@ -197,7 +214,7 @@ app.put('/api/profile', (req, res) => {
             return res.status(400).json({ error: 'No fields to update.' });
         }
 
-        values.push(email.toLowerCase());
+        values.push(email);
         const sql = `UPDATE users SET ${updates.join(', ')} WHERE email = ?`;
         db.prepare(sql).run(...values);
 
@@ -207,6 +224,60 @@ app.put('/api/profile', (req, res) => {
         console.error('  [ERROR] Profile:', err.message);
         res.status(500).json({ error: 'Server error. Please try again.' });
     }
+});
+
+const mockRecipes = [
+    { name: "Masala Dosa", mealType: "Breakfast", cuisine: "South Indian", category: "Vegetarian", calories: 250, prepTimeMinutes: 30, ingredients: ["Rice batter", "Potato", "Onion"] },
+    { name: "Egg Bhurji", mealType: "Breakfast", cuisine: "Indian", category: "Non-Vegetarian", calories: 220, prepTimeMinutes: 10, ingredients: ["Eggs", "Onion", "Tomato"] },
+    { name: "Smoothie Bowl", mealType: "Breakfast", cuisine: "Continental", category: "Vegan", calories: 280, prepTimeMinutes: 10, ingredients: ["Banana", "Almond milk", "Chia seeds"] },
+    { name: "Chicken Biryani", mealType: "Lunch", cuisine: "Hyderabadi", category: "Non-Vegetarian", calories: 550, prepTimeMinutes: 60, ingredients: ["Chicken", "Rice", "Yogurt"] },
+    { name: "Paneer Butter Masala + Roti", mealType: "Dinner", cuisine: "North Indian", category: "Vegetarian", calories: 500, prepTimeMinutes: 35, ingredients: ["Paneer", "Tomato", "Wheat flour"] },
+    { name: "Fruit Salad", mealType: "Snack", cuisine: "Healthy", category: "Vegan", calories: 120, prepTimeMinutes: 10, ingredients: ["Apple", "Banana", "Orange"] },
+    { name: "Butter Chicken + Naan", mealType: "Dinner", cuisine: "North Indian", category: "Non-Vegetarian", calories: 620, prepTimeMinutes: 45, ingredients: ["Chicken", "Tomato", "Butter", "Wheat flour"] }
+];
+
+app.get('/api/recipes', (req, res) => res.json(mockRecipes));
+
+app.get('/api/recommendations', verifyToken, (req, res) => {
+    const user = db.prepare('SELECT diet FROM users WHERE email = ?').get(req.user.email);
+    const pref = user && user.diet ? user.diet.toLowerCase() : 'vegetarian';
+    const recs = mockRecipes.filter(r => {
+        const cat = r.category.toLowerCase();
+        if (pref === 'vegan') return cat === 'vegan';
+        if (pref === 'vegetarian') return cat === 'vegetarian' || cat === 'vegan';
+        return true; // non-veg gets everything
+    });
+    res.json(recs);
+});
+
+app.get('/api/dailyPlan', verifyToken, (req, res) => {
+    const user = db.prepare('SELECT diet FROM users WHERE email = ?').get(req.user.email);
+    const pref = user && user.diet ? user.diet.toLowerCase() : 'vegetarian';
+    const recs = mockRecipes.filter(r => {
+        const cat = r.category.toLowerCase();
+        if (pref === 'vegan') return cat === 'vegan';
+        if (pref === 'vegetarian') return cat === 'vegetarian' || cat === 'vegan';
+        return true;
+    });
+    res.json({
+        totalCalories: recs.reduce((sum, r) => sum + r.calories, 0),
+        meals: recs.slice(0, 3)
+    });
+});
+
+app.get('/api/weeklyPlan', verifyToken, (req, res) => {
+    const user = db.prepare('SELECT diet FROM users WHERE email = ?').get(req.user.email);
+    const pref = user && user.diet ? user.diet.toLowerCase() : 'vegetarian';
+    const recs = mockRecipes.filter(r => {
+        const cat = r.category.toLowerCase();
+        if (pref === 'vegan') return cat === 'vegan';
+        if (pref === 'vegetarian') return cat === 'vegetarian' || cat === 'vegan';
+        return true;
+    });
+    res.json([
+        { date: "Monday", totalCalories: 1500, meals: recs.slice(0, 3) },
+        { date: "Tuesday", totalCalories: 1600, meals: recs.slice(0, 3) }
+    ]);
 });
 
 // POST /api/history — Save a daily meal plan

@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:8080';
+const API_BASE = 'http://localhost:3000';
 
 // Global State
 let currentUser = null;
@@ -275,6 +275,21 @@ function updateUI() {
     const emailStr = currentUser.email || `${currentUser.name.split(' ')[0].toLowerCase()}@mealcraft.app`;
     document.getElementById('profileEmailSubtitle').innerText = emailStr;
     document.getElementById('dashGoal').innerText = Number(currentUser.dailyCalorieGoal).toLocaleString();
+    
+    // Diet Mode
+    if (currentUser.dietPreference) {
+        document.querySelectorAll('.goal-bar .goal-pill[data-diet-mode]').forEach(p => p.classList.remove('active'));
+        const pill = document.querySelector(`.goal-pill[data-diet-mode="${currentUser.dietPreference.toLowerCase()}"]`);
+        if (pill) pill.classList.add('active');
+        
+        let icon = '🥬';
+        let label = 'Vegetarian';
+        if (currentUser.dietPreference.toLowerCase() === 'non-vegetarian') { icon = '🍗'; label = 'Non-Veg'; }
+        else if (currentUser.dietPreference.toLowerCase() === 'vegan') { icon = '🌱'; label = 'Vegan'; }
+        
+        const status = document.getElementById('dietModeStatus');
+        if (status) status.innerHTML = `${icon} Currently planning <strong>${label}</strong> meals`;
+    }
     
     // Profile section
     document.getElementById('profileAvatarLg').innerText = (currentUser.name || 'U')[0].toUpperCase();
@@ -813,7 +828,7 @@ function setGoalMode(mode) {
     currentGoalMode = mode;
     
     // Update pills UI
-    document.querySelectorAll('.goal-pill').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.goal-pill[data-goal]').forEach(p => p.classList.remove('active'));
     document.querySelector(`.goal-pill[data-goal="${mode}"]`).classList.add('active');
     
     // Adjust logic
@@ -841,4 +856,44 @@ function setGoalMode(mode) {
     updateUI();
     generateAndShowDailyPlan();
     showToast(`🎯 Goal set to ${label}`);
+}
+
+// ==========================================
+//  DIET MODE MANAGEMENT
+// ==========================================
+async function setDietMode(mode) {
+    currentUser.dietPreference = mode;
+    
+    // Update pills UI
+    document.querySelectorAll('.goal-pill[data-diet-mode]').forEach(p => p.classList.remove('active'));
+    document.querySelector(`.goal-pill[data-diet-mode="${mode}"]`).classList.add('active');
+    
+    // Adjust logic
+    let icon = '🥬';
+    let label = 'Vegetarian';
+    if (mode === 'non-vegetarian') { icon = '🍗'; label = 'Non-Veg'; }
+    else if (mode === 'vegan') { icon = '🌱'; label = 'Vegan'; }
+    
+    // Update status bar
+    const status = document.getElementById('dietModeStatus');
+    if (status) status.innerHTML = `${icon} Currently planning <strong>${label}</strong> meals`;
+    
+    try {
+        // Update backend profile
+        await fetch(`${API_BASE}/api/profile`, {
+            method: 'PUT',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${currentToken}`
+            },
+            body: JSON.stringify({ diet: mode })
+        });
+        
+        // Refresh everything based on new diet
+        fetchAllData();
+        showToast(`🥗 Diet set to ${label}`);
+    } catch (err) {
+        console.error(err);
+        showToast(`❌ Failed to update diet`);
+    }
 }
